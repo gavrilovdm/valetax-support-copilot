@@ -21,9 +21,6 @@ jobs:
       - name: Lint
         run: uvx ruff check .
 
-      # The same rule as the docs-check hook; keep the excludes in step with .claude/kit.json.
-      - name: Documentation
-        run: uvx ruff check --isolated --select D100,D101,D102,D103 --extend-exclude tests,migrations,versions,scripts,.claude .
 
       - name: Types
         run: uv run --frozen mypy
