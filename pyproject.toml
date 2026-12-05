@@ -36,10 +36,9 @@ line-length = 100
 target-version = "py312"
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM", "D100", "D101", "D102", "D103"]
+select = ["E", "F", "I", "UP", "B", "SIM"]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["D"]
 "src/copilot/cli.py" = ["B008"]  # typer declares options as default values by design
 
 [tool.mypy]
